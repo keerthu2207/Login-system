@@ -128,8 +128,8 @@ def signup():
         print("Database error:", err)
 
 
-SENDER_EMAIL = "keerthanaachandru2005@gmail.com"
-SENDER_PASSWORD = "vxoajmcuhatzmxuk"
+SENDER_EMAIL = ""
+SENDER_PASSWORD = ""
 
 def send_otp(receiver_email, otp):
 
